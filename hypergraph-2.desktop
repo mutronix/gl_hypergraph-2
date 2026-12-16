@@ -1,0 +1,23 @@
+[Desktop Entry]
+Exec=hypergraph-2.kss
+Icon=tdescreensaver
+Type=Application
+Actions=Setup;InWindow;Root;
+X-TDE-Category=OpenGL Screen Savers
+Name=Hypergraph 2
+Comment=Branching Wolfram's hypergraph rendered in 3D
+
+[Desktop Action Setup]
+Exec=hypergraph-2.kss -setup
+Name=Setup...
+
+[Desktop Action InWindow]
+Exec=hypergraph-2.kss -window-id %w
+Name=Display in Specified Window
+NoDisplay=true
+
+[Desktop Action Root]
+Exec=hypergraph-2.kss -root
+Name=Display in Root Window
+NoDisplay=true
+
